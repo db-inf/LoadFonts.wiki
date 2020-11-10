@@ -1,0 +1,1 @@
+Hier verwijs ik naar de [welkomstpagina](Thuis)
